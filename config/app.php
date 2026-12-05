@@ -115,6 +115,7 @@ return [
         'tr' => 'Türkçe',
         'vi' => 'Vietnamese',
         'zh_CN' => '简体中文',
+        'zh_HK' => '繁體中文（香港）',
     ],
 
     /*

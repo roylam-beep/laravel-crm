@@ -46,6 +46,7 @@ class Installer extends Command
         'fa' => 'Persian',
         'pt_BR' => 'Portuguese',
         'zh_CN' => 'Chinese (Simplified)',
+        'zh_HK' => 'Chinese (Traditional, Hong Kong)',
     ];
 
     /**
